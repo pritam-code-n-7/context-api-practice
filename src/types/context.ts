@@ -1,4 +1,4 @@
 export type TContext={
-    theme:boolean;
+    isTheme:boolean;
     onToggle:()=>void;
 }

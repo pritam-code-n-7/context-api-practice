@@ -2,14 +2,14 @@ import { useState, type ReactNode } from "react"
 import appContext from "./createContext";
 
 const ContextProvider = ({children}:{children:ReactNode}) => {
-    const [theme, setTheme] = useState(false);
+    const [isTheme, setIsTheme] = useState(false);
 
     // Function for toggle the theme
     const onToggle = ()=>{
-        setTheme(!theme)
+        setIsTheme(!isTheme)
     }
   return (
-    <appContext.Provider value={{theme, onToggle}}>
+    <appContext.Provider value={{isTheme, onToggle}}>
         {children}
     </appContext.Provider>
   )
