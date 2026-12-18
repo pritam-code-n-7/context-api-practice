@@ -17,7 +17,7 @@ const Layout = () => {
     <>
       <NavBar />
       <div
-        className={`flex min-h-dvh w-full ${isTheme ? `bg-black text-white` : ``}`}>
+        className={`flex min-h-dvh w-full ${isTheme ? `bg-black text-white` : `bg-accent`}`}>
         <Outlet />
       </div>
     </>
