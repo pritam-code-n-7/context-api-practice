@@ -12,7 +12,7 @@ const ProductListCard = ({promise}: { promise: Promise<TProduct[] | null> }) => 
   return (
     <>
 {products && products.map((item:TProduct)=>(
-    <Card key={item.id} className="p-5 flex flex-col items-center justify-center gap-3 lg:w-[400px] lg:h-[300px]">
+    <Card key={item.id} className="p-5 flex flex-col items-center justify-center gap-3 lg:w-[400px] lg:h-[300px] md:w-[221px] md:h-[297px] w-[295px] h-[277px]">
         <img src={item.images[0]} alt={item.title} className="h-16 w-20"/>
         <CardHeader className="flex flex-col items-center w-full">
             <CardAction>

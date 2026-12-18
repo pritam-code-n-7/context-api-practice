@@ -8,7 +8,7 @@ const ProductDetailsCard = ({promise}:{promise:Promise<TProduct | null>}) => {
     const productItem = use(promise)
   return (
     <>
-    <Card key={productItem?.id} className="p-5 flex flex-col items-center justify-center gap-3 lg:w-[400px] lg:h-[300px]">
+    <Card key={productItem?.id} className="p-5 flex flex-col items-center justify-center gap-3 lg:w-[400px] lg:h-[300px] md:w-[221px] md:h-[297px] w-[295px] h-[277px]">
         <img src={productItem?.images[0]} alt={productItem?.title} className="h-16 w-20"/>
         <CardHeader className="flex flex-col items-center w-full">
             <CardAction>
